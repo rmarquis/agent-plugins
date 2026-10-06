@@ -1,6 +1,6 @@
 ---
 name: style-clarity-and-grace
-description: Analyze and revise prose according to Joseph Williams and Joseph Bizup's Style: Lessons in Clarity and Grace (12th edition) — reader-focused principles of correctness, clarity, concision, and grace.
+description: "Analyze and revise prose according to Joseph Williams and Joseph Bizup's Style: Lessons in Clarity and Grace (12th edition) — reader-focused principles of correctness, clarity, concision, and grace."
 ---
 
 # Style: Lessons in Clarity and Grace
