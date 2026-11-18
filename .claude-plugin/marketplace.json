@@ -1,0 +1,59 @@
+{
+  "name": "remy-agent-plugins",
+  "owner": {
+    "name": "Remy"
+  },
+  "metadata": {
+    "description": "Software-development pipeline plugins and writing/speaking skills"
+  },
+  "plugins": [
+    {
+      "name": "kotlin-functional",
+      "source": "./agent-plugins/kotlin-functional",
+      "description": "Generate and review functional-first, idiomatic Kotlin implementations with comprehensive KDoc documentation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "software-architecture",
+      "source": "./agent-plugins/software-architecture",
+      "description": "Design internal software architecture using principles from 'A Philosophy of Software Design' by John Ousterhout",
+      "version": "1.0.0"
+    },
+    {
+      "name": "software-implementation",
+      "source": "./agent-plugins/software-implementation",
+      "description": "Generate production-ready implementation from architecture and specification documents, with language-aware profiles and test-driven validation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "software-requirements",
+      "source": "./agent-plugins/software-requirements",
+      "description": "Transform informal feature descriptions into structured software requirements documents",
+      "version": "1.0.0"
+    },
+    {
+      "name": "software-specification",
+      "source": "./agent-plugins/software-specification",
+      "description": "Generate executable test specifications (contracts, behaviors, properties) from architecture and requirements documents",
+      "version": "1.0.0"
+    },
+    {
+      "name": "elements-of-style",
+      "source": "./elements_of_style",
+      "description": "Rewrite, edit, or polish prose according to Strunk & White's The Elements of Style (4th / 2005 edition)",
+      "version": "1.0.0"
+    },
+    {
+      "name": "how-to-speak",
+      "source": "./how_to_speak",
+      "description": "Shape presentation decks according to Patrick Winston's MIT \"How to Speak\" lecture",
+      "version": "1.0.0"
+    },
+    {
+      "name": "style-clarity-and-grace",
+      "source": "./style_clarity_and_grace",
+      "description": "Analyze and revise prose according to Williams & Bizup's Style: Lessons in Clarity and Grace (12th edition)",
+      "version": "1.0.0"
+    }
+  ]
+}
