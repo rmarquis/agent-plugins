@@ -54,6 +54,12 @@
       "source": "./style_clarity_and_grace",
       "description": "Analyze and revise prose according to Williams & Bizup's Style: Lessons in Clarity and Grace (12th edition)",
       "version": "1.0.0"
+    },
+    {
+      "name": "lean-deck",
+      "source": "./lean_deck",
+      "description": "Draft or review presentation decks that are quick to build and quick to present: promise, one idea per slide, keywords and a visual on the slide, the talk in the notes",
+      "version": "1.0.0"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "name": "lean-deck",
+  "version": "1.0.0",
+  "description": "Draft or review presentation decks that are quick to build and quick to present: promise, one idea per slide, keywords and a visual on the slide, the talk in the notes",
+  "author": {
+    "name": "Remy"
+  },
+  "keywords": [
+    "presentations",
+    "slides",
+    "deck",
+    "marp",
+    "speaking"
+  ],
+  "skills": [
+    "./"
+  ]
+}
