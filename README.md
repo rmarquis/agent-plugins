@@ -24,6 +24,7 @@ See [`agent-plugins/README.md`](agent-plugins/README.md) for full plugin details
 - **`elements_of_style/`** — Rewrite, edit, and polish prose for clarity, brevity, and vigor using Strunk & White's *The Elements of Style*.
 - **`style_clarity_and_grace/`** — Analyze and revise prose using Williams & Bizup's *Style: Lessons in Clarity and Grace*: reader-focused principles of correctness, clarity, concision, and grace.
 - **`how_to_speak/`** — Shape presentation decks according to Patrick Winston's MIT *How to Speak* lecture.
+- **`lean_deck/`** — Draft or review presentation decks that are quick to build and quick to present: a promise, one idea per slide, keywords and one visual on the slide, the talk in the speaker notes. A lighter take on *How to Speak*; Marp appendix included.
 
 ## Directory layout
 
