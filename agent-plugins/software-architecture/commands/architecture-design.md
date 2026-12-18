@@ -45,7 +45,7 @@ Design internal software architecture from requirements documentation, applying 
    - **Deep modules**: maximize functionality behind simple interfaces
    - **Information hiding**: encapsulate decisions likely to change
    - **Different layer, different abstraction**: each layer adds value
-   - Use the `architecture-design` skill for guidance.
+   - Use the `architecture-engineering` skill for guidance.
 
 5. **Generate Architecture Document**
    Create `docs/architecture/<feature-name>.md` with:

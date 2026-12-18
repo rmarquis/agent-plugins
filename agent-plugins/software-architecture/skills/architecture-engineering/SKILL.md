@@ -1,5 +1,5 @@
 ---
-name: architecture-design
+name: architecture-engineering
 description: |
   Use this skill when the user asks to design architecture, design software, design modules,
   reduce complexity, create deep modules, apply information hiding, review module depth,

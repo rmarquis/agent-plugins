@@ -16,7 +16,7 @@ requirements → architecture → specification → implementation
 
 - **Command**: `architecture-design` — design architecture from requirements
 - **Agent**: `architecture-designer` — autonomous architecture design
-- **Skill**: `architecture-design` — Ousterhout design principles
+- **Skill**: `architecture-engineering` — Ousterhout design principles
 
 ## Usage
 

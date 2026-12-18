@@ -22,9 +22,9 @@
   ],
   "skills": [
     {
-      "name": "architecture-design",
+      "name": "architecture-engineering",
       "description": "Ousterhout's principles for creating software with minimal complexity",
-      "path": "skills/architecture-design/SKILL.md"
+      "path": "skills/architecture-engineering/SKILL.md"
     }
   ]
 }

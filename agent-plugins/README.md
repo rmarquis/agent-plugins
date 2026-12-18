@@ -21,7 +21,7 @@ Design internal software architecture using John Ousterhout's *A Philosophy of S
 
 - **Command**: `architecture-design`
 - **Agent**: `architecture-designer`
-- **Skill**: `architecture-design`
+- **Skill**: `architecture-engineering`
 - **Output**: `docs/architecture/<feature-name>.md`
 
 ### 3. software-specification
