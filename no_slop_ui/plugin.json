@@ -1,0 +1,16 @@
+{
+  "name": "no-slop-ui",
+  "version": "1.0.0",
+  "description": "Design, build, or review user interfaces that fit the product and the user's task instead of looking like generic AI output",
+  "author": {
+    "name": "Remy"
+  },
+  "keywords": ["ui", "frontend", "design", "review", "accessibility"],
+  "skills": [
+    {
+      "name": "no-slop-ui",
+      "description": "Stack-neutral UI design and review: task-first layout, existing design system, complete states, restrained defaults, review checklist",
+      "path": "SKILL.md"
+    }
+  ]
+}

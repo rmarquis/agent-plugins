@@ -26,6 +26,10 @@ See [`agent-plugins/README.md`](agent-plugins/README.md) for full plugin details
 - **`how_to_speak/`** — Shape presentation decks according to Patrick Winston's MIT *How to Speak* lecture.
 - **`lean_deck/`** — Draft or review presentation decks that are quick to build and quick to present: a promise, one idea per slide, keywords and one visual on the slide, the talk in the speaker notes. A lighter take on *How to Speak*; Marp appendix included.
 
+## Interface design skill
+
+- **`no_slop_ui/`** — Design, build, or review user interfaces that fit the product and the user's task instead of looking like generic AI output. Stack-neutral; adapted from Leo Stehlik's [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) (MIT).
+
 ## Directory layout
 
-The software plugins are grouped under `agent-plugins/` so the pipeline stays together and can be installed or referenced as a unit. The writing and speaking skills live at the repository root because they are independent, reusable capabilities unrelated to the software workflow.
+The software plugins are grouped under `agent-plugins/` so the pipeline stays together and can be installed or referenced as a unit. The writing, speaking, and interface design skills live at the repository root because they are independent, reusable capabilities unrelated to the software workflow.

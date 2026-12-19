@@ -1,0 +1,11 @@
+{
+  "name": "no-slop-ui",
+  "version": "1.0.0",
+  "description": "Design, build, or review user interfaces that fit the product and the user's task instead of looking like generic AI output",
+  "author": "Remy",
+  "keywords": ["ui", "frontend", "design", "review", "accessibility"],
+  "interface": {
+    "displayName": "No Slop UI",
+    "shortDescription": "Task-first UI design and review without generic AI styling"
+  }
+}
